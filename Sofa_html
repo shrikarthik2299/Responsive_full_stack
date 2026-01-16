@@ -1,0 +1,189 @@
+<!DOCTYPE htsofa1_imageml>
+<html>
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <title>responsivetask1</title>
+    <link rel="stylesheet" href="sofa.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <div class="total_header">
+
+            <div class="header_div1">
+
+
+                <div class="header_image">
+
+                    <img src="photos/Artboard 22 1.png" alt="card1">
+
+                </div>
+                <div class="header_content">
+
+                    <div class="join">
+
+                        <p>Join as Design Expert </p>
+                    </div>
+
+
+                    <div class="partner">
+                        <p> Partner with LAND interior</p>
+
+                    </div>
+                </div>
+
+                
+            <div class="menu">
+
+                <img class="menu_image" src="photos/dashicons_menu-alt.png" alt="card1">
+
+            </div>
+            </div>
+            
+            <div class="header_div2">
+                <div class="links">
+                    <ul>
+                        <li>About</li>
+                        <li>Projects</li>
+                        <li>Studio</li>
+                        <li>Blog</li>
+                        <li>Contact</li>
+                    </ul>
+                </div>
+
+            </div>
+            </div>
+
+
+        </div>
+    </header>
+
+    <section id="banner">
+
+        <div class="container">
+            <div class="ban_class">
+        <div class="sofa1">
+
+            <div class="sofa1_image">
+                <img src="photos/image 15.png" alt="card1">
+            </div>
+
+            <div class="rectangle1">
+
+                <div class="Rec1_content">
+
+                    <p>Get personalised home interiors</p>
+
+                    <p class="Rec2_content">in just 50 days</p>
+                </div>
+
+                <button class="Rec1_BTN">SPEAK WITH A ONLINE CONSULTANT</button>
+
+
+
+            </div>
+
+
+        </div>
+
+        <div class="why_land_class">
+
+
+            <div class="why_land">
+
+                <p>Why LAND Interiors</p>
+
+            </div>
+
+            <div class="gadges">
+
+                <div class="calendar">
+
+                    <div class="cal1">
+
+                        <img class=cal1_image src="photos/Vector.png" alt="card1">
+
+                    </div>
+
+                  
+                    
+                    <div class="cal1_content">
+
+                        <p>50 days or we
+                            pay you rent</p>
+                    </div>
+
+                </div>
+
+
+                <div class="smile">
+
+
+
+                    <div class="smile_image">
+
+
+                        <img src="photos/bx_bx-home-smile.png" alt="card1">
+
+                    </div>
+                    <div class="cal1_content">
+
+                        <p>1500+happy
+                            customers</p>
+                    </div>
+
+
+                </div>
+
+                <div class="medal">
+
+
+
+                    <div class="medal_image">
+
+
+                        <img src="photos/teenyicons_certificate-outline.png" alt="card1">
+
+                    </div>
+
+
+                    <div class="cal1_content">
+
+                        <p>300+ design
+                            experties</p>
+                    </div>
+
+                </div>
+
+
+
+
+            </div>
+
+
+
+
+
+
+        </div>
+
+
+            </div>
+
+        </div>
+    </section>
+
+</body>
